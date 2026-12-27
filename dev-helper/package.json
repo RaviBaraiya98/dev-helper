@@ -1,7 +1,7 @@
 {
   "name": "@ravibaraiya_98/dev-helper",
-  "version": "2.2.2",
-  "description": "A beginner-friendly CLI tool that helps developers set up projects and understand errors (READ-ONLY, never executes project code)",
+  "version": "2.2.5",
+  "description": "Safe, read-only CLI tool to check project setups across 10+ stacks and explain Git & build errors in plain English.",
   "main": "bin/index.js",
   "bin": {
     "dev-helper": "./bin/index.js"
@@ -17,20 +17,25 @@
   },
   "keywords": [
     "cli",
-    "developer-tools",
     "git",
+    "git-errors",
+    "merge-conflict",
+    "developer-tools",
     "setup",
+    "environment-checker",
+    "error-explainer",
+    "debugging",
     "beginner-friendly",
+    "safe",
+    "read-only",
     "nodejs",
     "python",
     "java",
     "rust",
     "go",
-    "docker",
-    "safe",
-    "read-only"
+    "docker"
   ],
-  "author": "",
+  "author": "Ravi Baraiya",
   "license": "MIT",
   "dependencies": {
     "chalk": "^4.1.2",
@@ -39,9 +44,13 @@
   "engines": {
     "node": ">=14.0.0"
   },
+  "homepage": "https://github.com",
+  "bugs": {
+    "url": "https://github.com"
+  },
   "repository": {
     "type": "git",
-    "url": ""
+    "url": "git+https://github.com"
   },
   "files": [
     "bin/",
