@@ -44,13 +44,13 @@
   "engines": {
     "node": ">=14.0.0"
   },
-  "homepage": "https://github.com",
+  "homepage": "https://github.com/RaviBaraiya98/dev-helper#readme",
   "bugs": {
-    "url": "https://github.com"
+    "url": "https://github.com/RaviBaraiya98/dev-helper/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com"
+    "url": "git+https://github.com/RaviBaraiya98/dev-helper.git"
   },
   "files": [
     "bin/",
